@@ -46,3 +46,6 @@ next-env.d.ts
 /tmp/
 /original.html
 /a-eweb.profile.json
+
+.vercel
+.env*
